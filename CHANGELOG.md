@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.1
+
+### Fixed
+
+- README: Data Studio is available on every plan; support tickets stay
+  Corporate (DA-0076).
+
 ## 0.12.0
 
 ### Added

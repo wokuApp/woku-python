@@ -740,8 +740,8 @@ Retry-After is honored instead of shortened to the jitter cap.
 
 base_url controls the origin even with a custom http_client. Absolute API paths
 are rejected and ids are encoded individually. The secret key remains server-side;
-webhook calls use a separate transport and never forward that key. Tickets and
-Data Studio are Corporate capabilities, while API access is available on all plans.
+webhook calls use a separate transport and never forward that key. Tickets are a
+Corporate capability; Data Studio and API access are available on all plans.
 
 See [the four-moment example](./examples/journey_hybrid.py). It uploads your JPEG,
 creates a disabled journey and previews conditional webhook content without
